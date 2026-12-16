@@ -18,6 +18,13 @@ export const friendsData: FriendItem[] = [
 		siteurl: "https://wamingmo.github.io/",
 		description: "碎碎念",
 	},
+	{
+		id: 2,
+		title: "Radiqal",
+		imgurl: "https://avatars.githubusercontent.com/u/79498706?v=4",
+		siteurl: "https://radiqalo.github.io",
+		description: "watching for file changes...",
+	},
 ];
 
 // 获取所有友情链接数据
