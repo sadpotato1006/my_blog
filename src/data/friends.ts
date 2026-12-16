@@ -6,6 +6,7 @@ export interface FriendItem {
 	title: string;
 	imgurl: string;
 	siteurl: string;
+	description?: string;
 }
 
 // 友情链接数据
@@ -15,6 +16,7 @@ export const friendsData: FriendItem[] = [
 		title: "wamingmo",
 		imgurl: "/assets/friend/wamingmo.jpg",
 		siteurl: "https://wamingmo.github.io/",
+		description: "碎碎念",
 	},
 ];
 
