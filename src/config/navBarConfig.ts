@@ -154,6 +154,8 @@ export const navBarConfig: NavBarConfig = {
 			],
 		},
 
+		// 预设链接：友链
+		LinkPreset.Friends,
 		LinkPreset.Aboutme,
 
 		// 自定义一级下拉菜单示例：个人内容页面
